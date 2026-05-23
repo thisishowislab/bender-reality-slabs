@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BENDER REALITY SLABS • Slab City</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: monospace; background: #0a0a0a; color: #ddd; }
+    .neon-green { text-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14; }
+    .neon-pink { text-shadow: 0 0 10px #ff00aa, 0 0 20px #ff00aa; }
+    .glow { box-shadow: 0 0 15px #39ff14; }
+  </style>
+</head>
+<body class="min-h-screen">
+  <nav class="fixed top-0 w-full bg-black/90 border-b border-white/30 py-4 px-6 flex justify-between z-50">
+    <div class="flex items-center gap-3">
+      <span class="text-3xl">🤖</span>
+      <div>
+        <div class="text-2xl font-bold neon-green">BENDER REALITY SLABS</div>
+        <div class="text-xs text-white/50">SLAB CITY • OFF-GRID</div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="pt-24 px-6 max-w-5xl mx-auto text-center">
+    <h1 class="text-7xl md:text-8xl font-bold leading-none tracking-tighter neon-green mb-6">
+      BENDER<br>REALITY<br>SLABS
+    </h1>
+    <p class="text-2xl text-white/70 mb-12">Pepper's Ghost • UV Neon • Desert Salvage • Illusions</p>
+  </div>
+
+  <!-- Reality Calibration -->
+  <div class="max-w-2xl mx-auto px-6 py-20 bg-zinc-950 border border-white/20">
+    <h2 class="text-5xl font-bold text-center mb-12 neon-pink">REALITY CALIBRATION MODULE</h2>
+    
+    <div class="space-y-10">
+      <div>
+        <label class="flex justify-between text-sm mb-2"><span>ILLUSION STRENGTH</span><span id="val1">65</span>%</label>
+        <input type="range" min="0" max="100" value="65" class="w-full accent-[#39ff14]" oninput="document.getElementById('val1').innerText = this.value">
+      </div>
+      <div>
+        <label class="flex justify-between text-sm mb-2"><span>NEON INTENSITY</span><span id="val2">80</span>%</label>
+        <input type="range" min="0" max="100" value="80" class="w-full accent-[#ff00aa]" oninput="document.getElementById('val2').innerText = this.value">
+      </div>
+      <div>
+        <label class="flex justify-between text-sm mb-2"><span>DESERT HAZE</span><span id="val3">45</span>%</label>
+        <input type="range" min="0" max="100" value="45" class="w-full accent-[#00f3ff]" oninput="document.getElementById('val3').innerText = this.value">
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center py-12 text-xs text-white/40">
+    Made in the desert with salvaged parts • Reality is open source
+  </div>
+</body>
+</html>
